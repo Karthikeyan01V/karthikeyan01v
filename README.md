@@ -5,17 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karthikeyan-v1898" target="_blank">
+  <a href="https://www.linkedin.com/in/karthikeyan-v1898/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
   </a>
   <a href="https://karthikeyan01v.github.io/Karthikeyan_Portfolio" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0a" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:karthikeyanv924@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
-  </a>
-  <a href="YOUR_RESUME_LINK" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-View-DC2626?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=0a0a0a" alt="Resume" />
   </a>
   <a href="https://github.com/karthikeyan01v" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=EF4444&labelColor=0a0a0a" alt="GitHub" />
@@ -56,8 +53,8 @@
   </tr>
   <tr>
     <td width="50%" align="center" style="padding: 14px;">
-      <h4>🎓 Certifications</h4>
-      <p><b>CEH · SC-200 · SC-500</b><br /><sub>Currently preparing for OSCP+ & CCSP</sub></p>
+      <h4>🎓 Key Certifications</h4>
+      <p><b>CEH · Qualys VMDR · Google Cybersecurity</b><br /><sub>Currently preparing for OSCP & SC-500</sub></p>
     </td>
     <td width="50%" align="center" style="padding: 14px;">
       <h4>🤝 Let's Collaborate</h4>
@@ -65,6 +62,25 @@
     </td>
   </tr>
 </table>
+
+<h2 align="center">🏅 Certifications & Training</h2>
+
+| Certification | Issuer | Issued |
+| :--- | :--- | :--- |
+| **Certified Ethical Hacker (CEH)** | EC-Council | — |
+| **Qualys VMDR Certified** | Qualys | — |
+| **Google Cybersecurity Professional** | Google | — |
+| **Red Team Associate** | Immersive | Sep 2026 |
+| **Reinvention with Agentic AI** | Accenture | Apr 2026 |
+| **API Security Fundamentals** | APIsec University | Mar 2026 |
+| **Web Fundamentals Certificate** | TryHackMe | Apr 2025 |
+| **Vulnerability Management (VM) - Foundation** | Qualys | Mar 2025 |
+| **Cybersecurity Kill Chain™** | Cybrary | Jan 2024 |
+| **OWASP Top 10 Web Application Security for Beginners** | Cognizant | Dec 2023 |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Preparing-OSCP_%7C_SC--500-DC2626?style=for-the-badge&labelColor=0a0a0a" alt="Preparing for OSCP and SC-500" />
+</p>
 
 <h2 align="center">🛠️ Security Tools & Tech Stack</h2>
 
@@ -96,6 +112,9 @@
 
 <h2 align="center">📊 GitHub Analytics & Activity</h2>
 
+<!-- START_REPOS_LIST -->
+<!-- END_REPOS_LIST -->
+
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=karthikeyan01v&show_icons=true&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&icon_color=ef4444&border_color=ef4444&border_radius=8" width="100%" style="max-width: 440px;" alt="GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=karthikeyan01v&layout=compact&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444&border_radius=8" width="100%" style="max-width: 350px;" alt="Top Languages" />
@@ -114,7 +133,7 @@
 <table border="0" align="center">
   <tr>
     <td align="center" width="220" style="padding: 16px;">
-      <a href="https://www.linkedin.com/in/karthikeyan-v1898" target="_blank">
+      <a href="https://www.linkedin.com/in/karthikeyan-v1898/" target="_blank">
         <img src="https://skillicons.dev/icons?i=linkedin" width="60" height="60" alt="LinkedIn" />
         <br /><br />
         <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
@@ -130,7 +149,7 @@
       <br /><sub><b>Projects & Write-ups</b></sub>
     </td>
     <td align="center" width="220" style="padding: 16px;">
-      <a href="mailto:YOUR_EMAIL">
+      <a href="mailto:karthikeyanv924@gmail.com">
         <img src="https://skillicons.dev/icons?i=gmail" width="60" height="60" alt="Gmail" />
         <br /><br />
         <img src="https://img.shields.io/badge/Email-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
