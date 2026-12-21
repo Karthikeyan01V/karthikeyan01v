@@ -57,7 +57,7 @@
   <tr>
     <td width="50%" align="center" style="padding: 14px;">
       <h4>🎓 Certifications</h4>
-      <p><b>CEH · SC-200 · AZ-500</b><br /><sub>Currently preparing for OSCP+ & CCSP</sub></p>
+      <p><b>CEH · SC-200 · SC-500</b><br /><sub>Currently preparing for OSCP+ & CCSP</sub></p>
     </td>
     <td width="50%" align="center" style="padding: 14px;">
       <h4>🤝 Let's Collaborate</h4>
