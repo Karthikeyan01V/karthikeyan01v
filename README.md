@@ -82,6 +82,34 @@
   <img src="https://img.shields.io/badge/Preparing-OSCP_%7C_SC--500-DC2626?style=for-the-badge&labelColor=0a0a0a" alt="Preparing for OSCP and SC-500" />
 </p>
 
+<h2 align="center">🎯 Labs & CTF Practice</h2>
+
+<p align="center">
+  <i>Hands-on offensive security labs, penetration testing paths, and real-world vulnerability challenges.</i>
+</p>
+
+<p align="center">
+  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/TryHackMe-Visit_Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0a0a0a" alt="TryHackMe Profile" />
+  </a>
+  <a href="https://app.hackthebox.com/profile/YOUR_HTB_USER_ID" target="_blank">
+    <img src="https://img.shields.io/badge/Hack_The_Box-Visit_Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=0a0a0a" alt="Hack The Box Profile" />
+  </a>
+</p>
+
+<table width="100%" border="0" align="center">
+  <tr>
+    <td width="50%" align="center" style="padding: 14px;">
+      <h4>🚩 TryHackMe</h4>
+      <p><b>Web, API & CVE Labs</b><br /><sub>Hands-on rooms & guided pentesting paths</sub></p>
+    </td>
+    <td width="50%" align="center" style="padding: 14px;">
+      <h4>📦 Hack The Box</h4>
+      <p><b>Offensive Security & Metasploit</b><br /><sub>Completed the Metasploit Framework learning path</sub></p>
+    </td>
+  </tr>
+</table>
+
 <h2 align="center">🛠️ Security Tools & Tech Stack</h2>
 
 <p align="center"><b>Enterprise Scanners & Network Security</b></p>
@@ -122,6 +150,10 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=karthikeyan01v&theme=blood&hide_border=false&border=ef4444&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=ef4444&dates=999999" width="100%" style="max-width: 480px;" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="assets/quote.svg" width="100%" style="max-width: 720px;" alt="Offensive Security Quote" />
 </p>
 
 <h2 align="center">📬 Let's Connect & Collaborate</h2>
