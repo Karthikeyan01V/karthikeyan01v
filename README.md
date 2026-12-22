@@ -89,10 +89,10 @@
 </p>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME" target="_blank">
+  <a href="https://tryhackme.com/p/KarthikeyanV17" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-Visit_Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0a0a0a" alt="TryHackMe Profile" />
   </a>
-  <a href="[https://app.hackthebox.com/profile/YOUR_HTB_USER_ID](https://profile.hackthebox.com/profile/01a15a71-649a-7351-84f4-62fe6521440f?utm_medium=copy_url)" target="_blank">
+  <a href="https://profile.hackthebox.com/profile/01a15a71-649a-7351-84f4-62fe6521440f" target="_blank">
     <img src="https://img.shields.io/badge/Hack_The_Box-Visit_Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=0a0a0a" alt="Hack The Box Profile" />
   </a>
 </p>
